@@ -12,11 +12,11 @@ browser UI. Built by [Scam AI](https://scam.ai) for document review before shari
 > output before sharing it.
 
 <p>
-  <img src="docs/assets/native-pdf-before.png" alt="Before: fictional contact sheet with a name, example email, reserved phone number, and a public purpose line" width="420">
-  <img src="docs/assets/native-pdf-after.png" alt="After: the saved PDF has solid black redactions over the detected contact fields while the purpose line remains readable" width="420">
+  <img src="docs/assets/native-pdf-before.png" alt="Before: fictional contact sheet with a name, example email, reserved phone number, and a public purpose line" width="400">
+  <img src="docs/assets/native-pdf-after.png" alt="After: the saved PDF has solid black redactions over the detected contact fields while the purpose line remains readable" width="400">
 </p>
 
-**Inspect the saved PDF.** Try selecting text or searching both files:
+**Inspect a fictional contact sheet.** Try these searches in the original and redacted PDFs.
 
 - Search for `alex@example.com` or `202-555-0100`. Both appear in the original.
 - Open the redacted copy. Both searches return zero matches.
