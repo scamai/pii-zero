@@ -48,9 +48,8 @@ purpose line remains, and checks that the original PDF's hash is unchanged.
 `evidence.json` records dependency versions, observed detector sources, entity
 counts, checks, and file hashes. The two PNGs are generated from those PDFs.
 
-To refresh the README assets after reviewing a new run, copy `before.png` to
-`docs/assets/native-pdf-before.png` and `after.png` to
-`docs/assets/native-pdf-after.png`. Update the version record above with the
+To refresh the README assets after reviewing a new run, copy both PDFs and both PNGs from the same run into
+`docs/assets/`, adding the `native-pdf-` prefix to each filename. Update the version record above with the
 actual evidence. The images inherit this repository's license; no third-party
 artwork is embedded.
 

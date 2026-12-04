@@ -5,7 +5,7 @@
 Inspect detected regions and save a separate redacted copy with a local CLI or
 browser UI. Built by [Scam AI](https://scam.ai) for document review before sharing.
 
-[Try a sample](#try-a-fictional-document) · [Setup](docs/setup.md) ·
+[View the original PDF](docs/assets/native-pdf-before.pdf) · [View the redacted PDF](docs/assets/native-pdf-after.pdf) · [Setup](docs/setup.md) ·
 [Limitations](docs/limitations.md) · [Get help](#support-and-contributions)
 
 > **Experimental.** Detection can miss sensitive information. Review every saved
@@ -16,9 +16,12 @@ browser UI. Built by [Scam AI](https://scam.ai) for document review before shari
   <img src="docs/assets/native-pdf-after.png" alt="After: the saved PDF has solid black redactions over the detected contact fields while the purpose line remains readable" width="420">
 </p>
 
-**Input → saved output.** These are renders of a real run on fictional data,
-using the searchable-PDF text path. The example checks that email and phone
-text were removed from the saved PDF, not just covered visually.
+**Inspect the saved PDF.** Try selecting text or searching both files:
+
+- Search for `alex@example.com` or `202-555-0100`. Both appear in the original.
+- Open the redacted copy. Both searches return zero matches.
+- Search for `local review`. The purpose line is readable in both files.
+
 [Reproduce this example](#try-a-fictional-document) ·
 [Image provenance and scope](docs/readme-media.md)
 
