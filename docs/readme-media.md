@@ -19,8 +19,8 @@ only fictional contact details and a public purpose line. Neither image is a
 mockup or a manually painted redaction. PyMuPDF renders each PDF after the real
 text detection and redaction functions run.
 
-The committed example used Python 3.11, spaCy 3.8.16 with `en_core_web_sm` 3.8.0,
-Presidio Analyzer 2.2.364, and PyMuPDF 2.0. The optional InsuranceNER model was
+The committed example used Python 3.11, spaCy 3.8.18 with `en_core_web_sm` 3.8.0,
+Presidio Analyzer 2.2.366, and PyMuPDF 2.1. The optional InsuranceNER model was
 absent, with its warning visible. All returned detections were from Presidio.
 
 ## Run it
@@ -48,9 +48,8 @@ purpose line remains, and checks that the original PDF's hash is unchanged.
 `evidence.json` records dependency versions, observed detector sources, entity
 counts, checks, and file hashes. The two PNGs are generated from those PDFs.
 
-To refresh the README assets after reviewing a new run, copy `before.png` to
-`docs/assets/native-pdf-before.png` and `after.png` to
-`docs/assets/native-pdf-after.png`. Update the version record above with the
+To refresh the README assets after reviewing a new run, copy both PDFs and both PNGs from the same run into
+`docs/assets/`, adding the `native-pdf-` prefix to each filename. Update the version record above with the
 actual evidence. The images inherit this repository's license; no third-party
 artwork is embedded.
 
